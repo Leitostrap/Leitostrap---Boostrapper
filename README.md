@@ -43,6 +43,8 @@
 - Lightweight installer with custom theme support
 - Redistributable-ready
 
----
+### ✨ Extra
+- Website: 
+- Discord: https://discord.gg/nM3fnaavdB
 
 > **Leitostrapper** is not affiliated with Roblox Corporation. Use at your own risk. best fucking boostrapper fuck roblox
