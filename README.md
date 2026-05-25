@@ -5,7 +5,7 @@
 ### 🎨 Appearance & Customization
 - Custom **backgrounds** with live preview & auto-refresh
 - **Themes** engine — custom installer themes with full editor
-- **Custom Sky** selector — deploy Froststrap sky `.tex` files
+- **Custom Sky** selector — deploy sky `.tex` files
 - **Cursor profiles** — 8+ themes (Default, White, Rainbow, etc.) with apply/unapply
 - Custom **font** support for bootstrapper dialogs
 
